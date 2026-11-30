@@ -1,2 +1,2 @@
-> **Disclaimer:** 
+> **Disclaimer:**
 Data is provided pursuant to the Washington state Public Records Act. It represents accurate reproductions of the records on file with the Skagit Council of Governments; however, SCOG cannot guarantee the accuracy of the underlying data, nor will SCOG assume any liability for the misuse, misinterpretation or misrepresentation of the requested documents. Questions regarding the data should be referred to the specific data provider. SCOG requests full attribution for the use of this data in presentations, calculations, displays or other uses.
